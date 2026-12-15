@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ono-education | 小・中学校向け学習・練習ポータル</title>
-  <meta name="description" content="小学校の授業や家庭学習で使える無料のWeb学習・計算練習教材集です。タブレットやPCのブラウザからインストール不要ですぐに学習を始められます。">
+  <meta name="description" content="小・中学校の授業や家庭学習で使える無料のWeb学習・計算練習教材集です。タブレットやPCのブラウザからインストール不要ですぐに学習を始められます。">
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,7 +38,7 @@
           <h1 class="text-lg sm:text-xl font-bold tracking-tight text-slate-100">
             ono-education <span class="text-sky-400 text-sm font-medium ml-1">学習教材ポータル</span>
           </h1>
-          <p class="text-xs text-slate-400">小学校向け 無料Web計算・学習ドリル集</p>
+          <p class="text-xs text-slate-400">小・中学校向け 無料Web計算・学習ドリル集</p>
         </div>
       </div>
       <div class="text-xs text-slate-400 bg-slate-800/80 px-3 py-1.5 rounded-full border border-slate-700 self-start sm:self-auto">

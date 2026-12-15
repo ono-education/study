@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ono-education | 小学校向け学習・計算練習ポータル</title>
+  <meta name="description" content="小学校の授業や家庭学習で使える無料のWeb学習・計算練習教材集です。タブレットやPCのブラウザからインストール不要ですぐに学習を始められます。">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: #0f172a; /* 落ち着いた暗めのスレートブルー */
+      color: #f1f5f9;
+    }
+    .card-hover {
+      transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      border-color: #38bdf8;
+      background-color: #1e293b;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- ヘッダー -->
+  <header class="border-b border-slate-800 bg-slate-900/90 sticky top-0 z-10 backdrop-blur">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-lg bg-sky-500/20 border border-sky-400/30 flex items-center justify-center text-sky-400 font-bold text-lg">
+          学
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight text-slate-100">
+            ono-education <span class="text-sky-400 text-sm font-medium ml-1">学習教材ポータル</span>
+          </h1>
+          <p class="text-xs text-slate-400">小学校向け 無料Web計算・学習ドリル集</p>
+        </div>
+      </div>
+      <div class="text-xs text-slate-400 bg-slate-800/80 px-3 py-1.5 rounded-full border border-slate-700 self-start sm:self-auto">
+        インストール不要・ブラウザ対応
+      </div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-8">
+
+    <!-- 案内ボックス -->
+    <section class="mb-8 rounded-xl bg-slate-800/60 border border-slate-700/80 p-5">
+      <h2 class="text-sm font-bold text-sky-400 mb-1.5">このサイトについて</h2>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        学校の授業や家庭学習での反復練習に活用できる無料のWeb学習教材をまとめています。
+        ログインや個人情報の入力は不要で、学習の進み具合は使用している端末のブラウザ内に自動で保存されます。
+      </p>
+    </section>
+
+    <!-- カテゴリフィルター・見出し -->
+    <div class="flex items-center justify-between mb-4">
+      <h2 class="text-base sm:text-lg font-bold text-slate-100 flex items-center gap-2">
+        <span class="w-1.5 h-5 bg-sky-400 rounded-full inline-block"></span>
+        学習教材一覧
+      </h2>
+      <span class="text-xs text-slate-400">公開中：1教材（順次追加予定）</span>
+    </div>
+
+    <!-- 教材カードグリッド -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <!-- 教材1：ワリザンタウン（学習版） -->
+      <a href="./warizan/" class="card-hover block rounded-xl bg-slate-800/80 border border-slate-700 p-5 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="text-xs font-medium px-2.5 py-0.5 rounded bg-sky-500/20 text-sky-300 border border-sky-500/30">
+              算数・わり算
+            </span>
+            <span class="text-xs text-slate-400">小学3年生〜</span>
+          </div>
+          <h3 class="text-lg font-bold text-slate-100 mb-2">
+            ワリザンタウン（わり算練習）
+          </h3>
+          <p class="text-sm text-slate-300 leading-relaxed mb-4">
+            わり算の計算問題を解きながら、自分のまちを少しずつ発展させていく計算練習ドリルです。九九の復習からあまりのあるわり算まで段階的に学習できます。
+          </p>
+        </div>
+        <div class="pt-3 border-t border-slate-700/80 flex items-center justify-between text-xs font-medium text-sky-400">
+          <span>学習をはじめる</span>
+          <span>→</span>
+        </div>
+      </a>
+
+      <!-- 追加予定プレースホルダー（不要なら削除可） -->
+      <div class="rounded-xl bg-slate-900/50 border border-dashed border-slate-800 p-5 flex flex-col justify-center items-center text-center min-h-[190px]">
+        <p class="text-sm font-medium text-slate-400 mb-1">新しい学習教材を準備中</p>
+        <p class="text-xs text-slate-500">かけ算・ひっ算・漢字などの練習ドリルを順次追加予定です。</p>
+      </div>
+
+    </div>
+
+    <!-- お知らせ・更新履歴 -->
+    <section class="mt-10 rounded-xl bg-slate-900/70 border border-slate-800 p-5">
+      <h2 class="text-sm font-bold text-slate-200 mb-3">更新情報</h2>
+      <ul class="space-y-2 text-xs text-slate-400">
+        <li class="flex items-start gap-3">
+          <span class="text-slate-500 shrink-0">2026.12.16</span>
+          <span class="text-slate-300">学習教材ポータル（ono-education/study）を公開し、「ワリザンタウン（わり算練習）」を追加しました。</span>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="border-t border-slate-800 bg-slate-950/60 py-5 mt-8">
+    <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
+      <p>© 2026 ono-education</p>
+      <p>小学校向け Web学習・計算練習教材</p>
+    </div>
+  </footer>
+
+</body>
+</html>

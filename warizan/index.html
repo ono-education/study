@@ -101,9 +101,9 @@
 
     <div class="flex items-center gap-2 shrink-0">
       <div class="bg-amber-50 border border-amber-200 text-amber-800 px-3 py-1 rounded-full text-xs sm:text-sm font-black flex items-center gap-1">
-        <span>⭐</span>
+        <span>🪙</span>
         <span id="coin-display">0</span>
-        <span>pt</span>
+        <span>コイン</span>
       </div>
       <div class="bg-indigo-50 border border-indigo-200 text-indigo-700 px-2.5 py-1 rounded-full text-xs font-bold hidden sm:flex items-center gap-1">
         <span>🔥</span>
@@ -126,19 +126,19 @@
         <!-- 左カラム -->
         <div class="lg:col-span-7 bg-white/90 backdrop-blur-xs rounded-3xl border border-white/80 p-6 sm:p-8 shadow-sm text-center flex flex-col justify-center space-y-4">
           <div class="inline-flex items-center justify-center gap-2 bg-indigo-100 text-indigo-800 text-xs font-black px-3.5 py-1 rounded-full mx-auto">
-            <span>わりざん専用（10もんノーミス10pt ＋ タイムボーナスさいだい+30pt）</span>
+            <span>わりざん専用（10もんノーミス10コイン ＋ タイムボーナスさいだい+30コイン）</span>
           </div>
           <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
             わりざんをれんしゅうして、じぶんの町を広げよう！
           </h2>
           <p class="text-xs sm:text-sm text-slate-700 max-w-2xl mx-auto font-bold">
-            10もんノーミスせいかいで10ポイント！さらにクリアタイムがはやいほどボーナスポイント（60びょういない+10・50びょういない+20・40びょういない+30）でさいだい40ポイント獲得できるよ！
+            10もんノーミスせいかいで10コイン！さらにクリアタイムがはやいほどボーナスコイン（60びょういない+10・50びょういない+20・40びょういない+30）でさいだい40コイン獲得できるよ！
           </p>
 
           <div class="grid grid-cols-3 gap-2.5 sm:gap-4 max-w-xl w-full mx-auto pt-1">
             <div class="bg-amber-50/95 border border-amber-300 rounded-2xl p-3">
-              <div class="text-[11px] font-black text-amber-800">もちポイント</div>
-              <div class="text-lg sm:text-xl font-black text-amber-950 mt-0.5"><span id="home-coins">0</span> pt</div>
+              <div class="text-[11px] font-black text-amber-800">もちコイン</div>
+              <div class="text-lg sm:text-xl font-black text-amber-950 mt-0.5"><span id="home-coins">0</span> まい</div>
             </div>
             <div class="bg-emerald-50/95 border border-emerald-300 rounded-2xl p-3">
               <div class="text-[11px] font-black text-emerald-800">タウンレベル</div>
@@ -157,7 +157,7 @@
             </button>
             <button type="button" onclick="navigateTo('shop')" class="bg-amber-600 hover:bg-amber-700 text-white px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-black shadow-md transition flex items-center gap-1.5">
               <span>🏛️</span>
-              <span>たてものこうかん</span>
+              <span>ショップ</span>
             </button>
             <button type="button" onclick="navigateTo('grid')" class="bg-sky-700 hover:bg-sky-800 text-white px-5 py-2.5 rounded-2xl text-xs sm:text-sm font-black shadow-md transition flex items-center gap-1.5">
               <span>📊</span>
@@ -323,8 +323,8 @@
             <div id="result-nomiss" class="text-base sm:text-lg font-black text-emerald-950 mt-1">たっせい！</div>
           </div>
           <div class="bg-amber-50 border border-amber-300 rounded-2xl p-3.5">
-            <div class="text-[11px] font-black text-amber-800">かくとくポイント</div>
-            <div class="text-xl sm:text-2xl font-black text-amber-950 mt-0.5">+<span id="result-earned">0</span> pt</div>
+            <div class="text-[11px] font-black text-amber-800">かくとくコイン</div>
+            <div class="text-xl sm:text-2xl font-black text-amber-950 mt-0.5">+<span id="result-earned">0</span> まい</div>
           </div>
         </div>
 
@@ -343,7 +343,7 @@
             🏡 ③ マイタウンへ行く
           </button>
           <button type="button" onclick="navigateTo('shop')" class="bg-amber-600 hover:bg-amber-700 text-white px-5 py-3 rounded-2xl text-xs sm:text-sm font-black shadow-md transition">
-            🏛️ たてものこうかんへ
+            🏛️ ショップへ
           </button>
           <button type="button" onclick="navigateTo('grid')" class="bg-sky-700 hover:bg-sky-800 text-white px-5 py-3 rounded-2xl text-xs sm:text-sm font-black shadow-md transition">
             📊 ④ 81マスひょうを見る
@@ -368,7 +368,7 @@
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button type="button" onclick="navigateTo('shop')" class="bg-amber-600 hover:bg-amber-700 text-white px-4 py-2 rounded-xl text-xs font-black shadow-xs transition">
-                🏛️ たてものこうかんへ
+                🏛️ ショップへ
               </button>
               <button type="button" onclick="navigateTo('grid')" class="bg-sky-700 hover:bg-sky-800 text-white px-4 py-2 rounded-xl text-xs font-black shadow-xs transition">
                 ④ 81マスひょうへ
@@ -408,7 +408,7 @@
       </div>
     </section>
 
-    <!-- たてものこうかん画面 -->
+    <!-- ショップ画面 -->
     <section id="screen-shop" class="hidden flex-1 w-full mx-auto flex-col gap-4 relative overflow-hidden rounded-3xl border border-amber-950/20 shadow-md bg-gradient-to-br from-amber-50 via-sky-50 to-emerald-50 p-4 sm:p-6">
       <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
         <img src="./assets/shop.png" alt="" onerror="this.style.display='none';" class="w-full h-full object-cover object-center">
@@ -420,9 +420,9 @@
           <div class="flex flex-wrap items-center justify-between gap-3 bg-white/90 backdrop-blur-xs rounded-2xl border border-white/80 px-5 py-4 shadow-sm">
             <div>
               <span class="text-xs font-black text-amber-800 bg-amber-100 px-2.5 py-0.5 rounded-full">
-                もちポイント：<span id="shop-coins">0</span> pt
+                もちコイン：<span id="shop-coins">0</span> まい
               </span>
-              <h2 class="text-xl font-black text-slate-900 mt-1">🏛️ たてものこうかん</h2>
+              <h2 class="text-xl font-black text-slate-900 mt-1">🏛️ ショップ</h2>
             </div>
             <div class="flex flex-wrap items-center gap-2">
               <button type="button" onclick="navigateTo('town')" class="bg-emerald-700 hover:bg-emerald-800 text-white px-4 py-2 rounded-xl text-xs font-black shadow-xs transition">
@@ -927,25 +927,25 @@
 
       if (isNoMiss && timeBonus === 30) {
         headline.textContent = '⚡ ノーミス＆40びょういない！すばらしいタイム！';
-        subtext.textContent = 'スピードもせいかくさもバッチリ！さいだい40ポイント獲得！';
+        subtext.textContent = 'スピードもせいかくさもバッチリ！さいだい40コイン獲得！';
       } else if (isNoMiss) {
         headline.textContent = '🌟 10もんノーミスせいかい！すごい！';
         subtext.textContent = 'つぎはもっとはやいタイムでボーナスをねらってみよう！';
       } else {
         headline.textContent = '💪 10もんやりきったね！おつかれさま！';
-        subtext.textContent = '10もんノーミスたっせいで10ポイント＋タイムボーナスがもらえるよ！';
+        subtext.textContent = '10もんノーミスたっせいで10コイン＋タイムボーナスがもらえるよ！';
       }
 
       document.getElementById('result-time').textContent = elapsedSeconds.toFixed(1);
       const nomissEl = document.getElementById('result-nomiss');
-      nomissEl.textContent = isNoMiss ? 'たっせい！（+10pt）' : 'ミスあり（0pt）';
+      nomissEl.textContent = isNoMiss ? 'たっせい！（+10コイン）' : 'ミスあり（0コイン）';
       nomissEl.className = isNoMiss
         ? 'text-base sm:text-lg font-black text-emerald-950 mt-1'
         : 'text-base sm:text-lg font-black text-rose-700 mt-1';
 
       document.getElementById('result-earned').textContent = totalEarned;
       document.getElementById('result-breakdown').textContent =
-        `ノーミス：${noMissCoins}pt ＋ クリアタイムボーナス（${elapsedSeconds.toFixed(1)}びょう）：+${timeBonus}pt`;
+        `ノーミス：${noMissCoins}コイン ＋ クリアタイムボーナス（${elapsedSeconds.toFixed(1)}びょう）：+${timeBonus}コイン`;
 
       const mistakesBox = document.getElementById('result-mistakes-box');
       const mistakesListEl = document.getElementById('result-mistakes-list');
@@ -1055,7 +1055,7 @@
             canAfford
               ? 'bg-amber-600 hover:bg-amber-700 text-white cursor-pointer shadow-xs'
               : 'bg-slate-200/75 text-slate-500 cursor-not-allowed'
-          }">${b.cost.toLocaleString()} pt でこうかん</button>
+          }">${b.cost.toLocaleString()} コイン</button>
         `;
         grid.appendChild(box);
       });
@@ -1122,7 +1122,7 @@
       const ownedTypes = BUILDINGS.filter(b => getOwnedCount(b.id) > 0);
 
       if (ownedTypes.length === 0) {
-        palette.innerHTML = '<span class="text-xs font-bold text-slate-600">まだたてものをもっていないよ。「たてものこうかんへ」でこうかんしてみよう！</span>';
+        palette.innerHTML = '<span class="text-xs font-bold text-slate-600">まだたてものをもっていないよ。「ショップへ」でこうかんしてみよう！</span>';
       } else {
         ownedTypes.forEach(b => {
           const rem = getRemainingCountForBuilding(b.id);
@@ -1295,7 +1295,7 @@
     }
 
     function resetProgress() {
-      if (!confirm('ポイント・たてもの・おいたばしょ・81マスひょうのきろくをぜんぶリセットしますか？')) return;
+      if (!confirm('コイン・たてもの・おいたばしょ・81マスひょうのきろくをぜんぶリセットしますか？')) return;
       saveData = { coins: 0, combo: 0, mastered: {}, ownedCounts: {}, placedItems: [] };
       selectedBuildingId = null;
       selectedPlacedUid = null;

@@ -2,33 +2,29 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
+  <meta name="google-site-verification" content="KYu0MkEcKIK6VkjZEK-bmCtxCA_059QYzsZcXDZsT6Y" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>ono-education｜小中学校の授業・学習アプリポータル</title>
-  <meta name="description" content="小学生・中学生の学びや学校の授業、家庭学習に使える教育アプリポータルサイト「ono-education」です。">
-  <meta name="keywords" content="ono-education,教育アプリ,小学校,中学校,小中学校,授業,GIGAスクール,児童,生徒,教員,保護者,学習教材">
-  <meta name="author" content="ono-education">
+  <title>O.LAB Study｜小中学校の学習・ブラウザ教材一覧</title>
+  <meta name="description" content="小学生・中学生の学習や授業、家庭での復習に使えるブラウザ学習アプリ・教材を集めたページです。広告は使用していません。">
+  <meta name="keywords" content="学習アプリ,教育アプリ,小学校,中学校,小中学校,授業,復習,教材,ドリル,ブラウザ学習,ワリザンタウン">
+  <meta name="author" content="O.LAB">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://ono-education.github.io/">
+  <link rel="canonical" href="https://ono-education.github.io/study/">
+  <link rel="icon" type="image/png" sizes="512x512" href="./image/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./image/favicon.png">
 
-  <!-- OGP（広告タグ・トラッキング広告スクリプトは不使用） -->
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="ono-education">
-  <meta property="og:title" content="ono-education｜小中学校の授業・学習アプリポータル">
-  <meta property="og:description" content="小学生・中学生・教員・保護者のための教育アプリ一覧ポータルサイトです。">
-  <meta property="og:url" content="https://ono-education.github.io/">
-  <meta property="og:locale" content="ja_JP">
-
-  <!-- 構造化データ（JSON-LD） -->
+  <!-- 小中学校の児童・生徒向け学習教材であることを明示する構造化データ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "ono-education",
+    "name": "O.LAB Study",
+    "alternateName": ["オーラボ スタディ", "O.LAB 学習アプリ一覧"],
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "All",
     "inLanguage": "ja",
-    "url": "https://ono-education.github.io/",
-    "description": "小学生・中学生の学習や学校の授業、家庭での復習に活用できる教育アプリポータルサイト。",
+    "url": "https://ono-education.github.io/study/",
+    "description": "小学生・中学生の学習や授業、家庭での復習に使えるブラウザ学習アプリ・教材一覧。",
     "audience": {
       "@type": "EducationalAudience",
       "educationalRole": ["student", "teacher", "parent"],
@@ -36,30 +32,25 @@
     },
     "author": {
       "@type": "Organization",
-      "name": "ono-education"
+      "name": "O.LAB"
     },
     "isAccessibleForFree": true
   }
   </script>
 
-  <style>
-    :root {
-      --bg: #f4f8fb;
-      --surface: #ffffff;
-      --ink: #172b3a;
-      --muted: #52697a;
-      --accent: #0f766e;
-      --accent-soft: #e6f4f1;
-      --border: #d5e2ea;
-    }
+  <!-- 外部CDNがブロックされても表示が崩れないよう基本スタイルを先行定義 -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 
-    /* スマホ・タブレット（iPad等）での誤操作・拡大防止 */
+  <style>
     html, body {
+      font-family: 'Noto Sans JP', "BIZ UDGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background-color: #0f172a;
+      color: #e2e8f0;
       margin: 0;
       padding: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "BIZ UDGothic", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
       touch-action: manipulation;
       overscroll-behavior-y: none;
       -webkit-text-size-adjust: 100%;
@@ -71,218 +62,52 @@
       user-select: none;
     }
 
-    input, textarea, [contenteditable="true"] {
-      -webkit-user-select: text;
-      user-select: text;
-    }
-
-    .wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 20px 16px 48px;
-    }
-
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 20px;
-      margin-bottom: 16px;
-    }
-
-    .badge {
-      display: inline-block;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 12px;
-      font-weight: bold;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 8px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: 26px;
-      line-height: 1.3;
-    }
-
-    .lead {
-      margin: 0;
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.65;
-    }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .sort-group {
-      display: flex;
-      gap: 8px;
-    }
-
-    .sort-btn {
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--ink);
-      font-family: inherit;
-      font-size: 14px;
-      padding: 8px 14px;
-      border-radius: 10px;
-      cursor: pointer;
-      touch-action: manipulation;
-    }
-
-    .sort-btn.is-active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #ffffff;
-      font-weight: bold;
-    }
-
-    .net-status {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .grid {
+    .grid-fallback {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
-      gap: 14px;
-    }
-
-    .card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 16px;
-      text-decoration: none;
-      color: inherit;
-      transition: transform 0.12s ease, border-color 0.12s ease;
-    }
-
-    .card:active {
-      transform: scale(0.99);
-      border-color: var(--accent);
-    }
-
-    .card-title {
-      margin: 0 0 6px;
-      font-size: 18px;
-      color: var(--ink);
-    }
-
-    .card-desc {
-      margin: 0 0 14px;
-      font-size: 13px;
-      color: var(--muted);
-      line-height: 1.55;
-    }
-
-    .card-foot {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12px;
-      color: var(--accent);
-      font-weight: bold;
-    }
-
-    /* ブロック時・取得失敗時は閲覧数表示だけを隠す */
-    .view-count[hidden] {
-      display: none !important;
-    }
-
-    .view-count {
-      color: var(--muted);
-      font-weight: normal;
-    }
-
-    footer {
-      margin-top: 28px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--muted);
-      line-height: 1.6;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 24px;
     }
   </style>
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <span class="badge">小中学校の授業・学習向け｜広告なし</span>
-      <h1>ono-education</h1>
-      <p class="lead">
-        小中学校向けの教育アプリポータルです。小学生・中学生の学習や、授業での活用、家庭での復習にお使いいただけます。
-      </p>
-    </header>
+<body class="bg-slate-900 text-slate-200 min-h-screen flex flex-col selection:bg-indigo-500/30 selection:text-indigo-200">
 
-    <div class="toolbar">
-      <div class="sort-group" role="group" aria-label="ならびかえ">
-        <button type="button" class="sort-btn is-active" id="btnSortDefault">おすすめ順</button>
-        <button type="button" class="sort-btn" id="btnSortPopular" hidden>人気順</button>
+  <!-- ヘッダー -->
+  <header class="bg-slate-950/90 backdrop-blur border-b border-slate-800 sticky top-0 z-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-indigo-500 text-white flex items-center justify-center shadow-sm shadow-indigo-950">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-black tracking-tight text-slate-100 leading-none">O.LAB Study</h1>
+          <p class="text-[11px] text-slate-400 font-medium mt-0.5">小中学校向け・学習アプリ一覧</p>
+        </div>
       </div>
-      <div class="net-status" id="netStatus"></div>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="max-w-6xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10 flex-1">
+    <div class="mb-7">
+      <h2 class="text-lg sm:text-xl font-bold text-slate-100">学習アプリ一覧</h2>
+      <p class="text-sm text-slate-400 mt-1 leading-relaxed">
+        小学生・中学生の学習や授業、家庭での復習に使えるブラウザ学習アプリです。
+      </p>
     </div>
 
-    <main class="grid" id="appGrid"></main>
+    <!-- アプリカード一覧（JavaScriptで自動生成） -->
+    <div id="app-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 grid-fallback"></div>
+  </main>
 
-    <footer>
-      ono-education（制作：ono-education）｜対象：小学生・中学生・教員・保護者
-    </footer>
-  </div>
+  <!-- フッター -->
+  <footer class="mt-16 py-8 border-t border-slate-800 text-center text-slate-500">
+    <p class="text-xs sm:text-sm">© 2026 O.LAB Study</p>
+  </footer>
 
   <script>
-    // =========================================================================
-    // 1. 自分のFirebaseプロジェクト設定に書き換える部分
-    // =========================================================================
-    const FIREBASE_CONFIG = {
-      apiKey: "YOUR_API_KEY",
-      authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-      projectId: "YOUR_PROJECT_ID",
-      storageBucket: "YOUR_PROJECT_ID.appspot.com",
-      messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-      appId: "YOUR_APP_ID"
-    };
-
-    // 公開する教育アプリ一覧（小中学校向けサンプル・必要に応じて追加・編集）
-    const APPS = [
-      {
-        id: "sample-math",
-        title: "けいさんトレーニング",
-        desc: "基本の計算から分数・文字式まで段階的に練習できる学習アプリ。",
-        url: "./apps/math/",
-        target: "小1〜中3"
-      },
-      {
-        id: "sample-kanji",
-        title: "学年別 かんじカード",
-        desc: "小学校・中学校で学ぶ漢字の読みや意味をテンポよくたしかめられるアプリ。",
-        url: "./apps/kanji/",
-        target: "小1〜中3"
-      },
-      {
-        id: "sample-nazo",
-        title: "ことば・思考力ワーク",
-        desc: "手がかりをもとに整理して考える力を育てるアクティビティ。",
-        url: "./apps/nazo/",
-        target: "児童・生徒"
-      }
-    ];
-
-    // =========================================================================
-    // 2. スマホ・タブレット（iPad等）のピンチ拡大・ダブルタップ拡大防止
-    // =========================================================================
+    // 児童・生徒の端末（iPad等）でのピンチ拡大・ダブルタップ拡大防止
     (function preventZoomGestures() {
       document.addEventListener("gesturestart", (e) => {
         e.preventDefault();
@@ -304,202 +129,81 @@
       }, { passive: false });
     })();
 
-    // =========================================================================
-    // 3. 画面描画・ソート管理
-    // =========================================================================
-    const state = {
-      sortMode: "default",
-      views: {},
-      viewsAvailable: false
-    };
-
-    function getTodayKey() {
-      const d = new Date();
-      const y = d.getFullYear();
-      const m = String(d.getMonth() + 1).padStart(2, "0");
-      const day = String(d.getDate()).padStart(2, "0");
-      return `${y}-${m}-${day}`;
-    }
-
-    function getSortedApps() {
-      const list = APPS.slice();
-      if (state.sortMode === "popular" && state.viewsAvailable) {
-        list.sort((a, b) => (state.views[b.id] || 0) - (state.views[a.id] || 0));
+    // ==========================================
+    // ▼ 学習アプリを追加するときはここに1ブロック足すだけ
+    // ==========================================
+    const APPS = [
+      {
+        title: "ワリザンタウン",
+        description: "1けたわりざん（1〜9の段・全81マス）をテンキーでテンポよく解きながら、コインを集めて自分だけの町を育てる学習ゲーム。",
+        url: "./warizan/",
+        image: "./warizan/assets/hometown.png",
+        fallbackIcon: "🏘️",
+        category: "算数・数学",
+        tag: "公開中",
+        tagColor: "bg-emerald-950/90 text-emerald-300 border-emerald-800/80"
       }
-      return list;
-    }
+    ];
+
+    const grid = document.getElementById("app-grid");
 
     function renderApps() {
-      const grid = document.getElementById("appGrid");
-      const btnDefault = document.getElementById("btnSortDefault");
-      const btnPopular = document.getElementById("btnSortPopular");
+      grid.innerHTML = "";
 
-      btnDefault.classList.toggle("is-active", state.sortMode === "default");
-      btnPopular.classList.toggle("is-active", state.sortMode === "popular");
-      btnPopular.hidden = !state.viewsAvailable;
-
-      grid.textContent = "";
-      for (const app of getSortedApps()) {
-        const card = document.createElement("a");
-        card.className = "card";
-        card.href = app.url;
-
-        const top = document.createElement("div");
-        const title = document.createElement("h2");
-        title.className = "card-title";
-        title.textContent = app.title;
-
-        const desc = document.createElement("p");
-        desc.className = "card-desc";
-        desc.textContent = app.desc;
-
-        top.append(title, desc);
-
-        const foot = document.createElement("div");
-        foot.className = "card-foot";
-
-        const target = document.createElement("span");
-        target.textContent = `対象：${app.target} →`;
-
-        const viewSpan = document.createElement("span");
-        viewSpan.className = "view-count";
-        if (state.viewsAvailable) {
-          const count = Number(state.views[app.id] || 0);
-          viewSpan.textContent = `閲覧 ${count.toLocaleString()}回`;
-          viewSpan.hidden = false;
-        } else {
-          viewSpan.hidden = true;
+      APPS.forEach(app => {
+        const card = document.createElement(app.comingSoon ? "div" : "a");
+        if (!app.comingSoon) {
+          card.href = app.url;
         }
+        card.className = `group bg-slate-800/90 rounded-2xl border border-slate-700/90 overflow-hidden shadow-sm transition flex flex-col ${
+          app.comingSoon
+            ? "opacity-70 cursor-default"
+            : "hover:shadow-md hover:shadow-black/30 hover:border-indigo-400/70 hover:-translate-y-0.5"
+        }`;
 
-        foot.append(target, viewSpan);
-        card.append(top, foot);
+        const thumbHtml = app.image
+          ? `<div class="aspect-video bg-slate-900 relative overflow-hidden border-b border-slate-700/80">
+               <img src="${app.image}" alt="${app.title}"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-300">
+               <div style="display:none;" class="w-full h-full items-center justify-center bg-gradient-to-br from-slate-800 to-slate-900 text-5xl">
+                 ${app.fallbackIcon}
+               </div>
+             </div>`
+          : `<div class="aspect-video bg-gradient-to-br from-slate-800 to-slate-900 flex items-center justify-center text-5xl border-b border-slate-700/80">
+               ${app.fallbackIcon}
+             </div>`;
+
+        card.innerHTML = `
+          ${thumbHtml}
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center justify-between gap-2 mb-2.5">
+              <span class="text-[11px] font-bold text-indigo-300 bg-indigo-950/90 border border-indigo-800/70 px-2.5 py-0.5 rounded-md">
+                ${app.category}
+              </span>
+              <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full border ${app.tagColor}">
+                ${app.tag}
+              </span>
+            </div>
+            <h3 class="text-base font-bold text-slate-100 group-hover:text-indigo-300 transition">
+              ${app.title}
+            </h3>
+            <p class="text-xs text-slate-400 leading-relaxed mt-2 flex-1">
+              ${app.description}
+            </p>
+            <div class="mt-4 pt-3 border-t border-slate-700/80 flex items-center justify-between text-xs font-bold ${
+              app.comingSoon ? "text-slate-500" : "text-indigo-300"
+            }">
+              <span>${app.comingSoon ? "Coming Soon" : "ひらいてみる"}</span>
+              ${app.comingSoon ? "" : `<span class="group-hover:translate-x-1 transition">→</span>`}
+            </div>
+          </div>
+        `;
         grid.appendChild(card);
-      }
-    }
-
-    document.getElementById("btnSortDefault").addEventListener("click", () => {
-      state.sortMode = "default";
-      renderApps();
-    });
-
-    document.getElementById("btnSortPopular").addEventListener("click", () => {
-      if (!state.viewsAvailable) return;
-      state.sortMode = "popular";
-      renderApps();
-    });
-
-    // =========================================================================
-    // 4. Firebase（Firestore）閲覧数カウンター＆1日1回スナップショット保存
-    // =========================================================================
-    function isConfigReady(cfg) {
-      return Boolean(
-        cfg &&
-        cfg.apiKey && !cfg.apiKey.startsWith("YOUR_") &&
-        cfg.projectId && !cfg.projectId.startsWith("YOUR_")
-      );
-    }
-
-    function loadScript(src) {
-      return new Promise((resolve, reject) => {
-        const s = document.createElement("script");
-        s.src = src;
-        s.async = true;
-        s.onload = resolve;
-        s.onerror = reject;
-        document.head.appendChild(s);
       });
     }
 
-    async function ensureDailyViewSnapshot(db, todayKey) {
-      const snapshotKey = `ono_edu_view_snap_${todayKey}`;
-      try {
-        if (localStorage.getItem(snapshotKey) === "1") {
-          return;
-        }
-      } catch (_) {}
-
-      const dailyDocRef = db.collection("daily_portal_views").doc(todayKey);
-      const counts = {};
-      for (const app of APPS) {
-        counts[app.id] = Number(state.views[app.id] || 0);
-      }
-
-      await dailyDocRef.set({
-        date: todayKey,
-        site: "ono-education",
-        counts,
-        updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-      }, { merge: true });
-
-      try {
-        localStorage.setItem(snapshotKey, "1");
-      } catch (_) {}
-    }
-
-    async function initFirestoreViews() {
-      if (!isConfigReady(FIREBASE_CONFIG)) {
-        state.viewsAvailable = false;
-        renderApps();
-        return;
-      }
-
-      try {
-        if (!window.firebase) {
-          await loadScript("https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js");
-          await loadScript("https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js");
-        }
-
-        if (!window.firebase.apps.length) {
-          window.firebase.initializeApp(FIREBASE_CONFIG);
-        }
-
-        const db = window.firebase.firestore();
-        const todayKey = getTodayKey();
-
-        const hitKey = `ono_edu_portal_hit_${todayKey}`;
-        let alreadyCountedToday = false;
-        try {
-          alreadyCountedToday = localStorage.getItem(hitKey) === "1";
-        } catch (_) {}
-
-        const portalStatsRef = db.collection("portal_stats").doc("summary");
-
-        if (!alreadyCountedToday) {
-          await db.runTransaction(async (tx) => {
-            const snap = await tx.get(portalStatsRef);
-            const currentTotal = snap.exists ? Number(snap.data().portalViews || 0) : 0;
-            const currentAppViews = snap.exists && snap.data().appViews ? snap.data().appViews : {};
-            tx.set(portalStatsRef, {
-              portalViews: currentTotal + 1,
-              appViews: currentAppViews,
-              updatedAt: firebase.firestore.FieldValue.serverTimestamp()
-            }, { merge: true });
-          });
-          try {
-            localStorage.setItem(hitKey, "1");
-          } catch (_) {}
-        }
-
-        const summarySnap = await portalStatsRef.get();
-        const data = summarySnap.exists ? summarySnap.data() : {};
-        const appViews = (data && typeof data.appViews === "object") ? data.appViews : {};
-
-        for (const app of APPS) {
-          state.views[app.id] = Number(appViews[app.id] || 0);
-        }
-
-        await ensureDailyViewSnapshot(db, todayKey);
-
-        state.viewsAvailable = true;
-        renderApps();
-      } catch (_) {
-        state.viewsAvailable = false;
-        renderApps();
-      }
-    }
-
     renderApps();
-    initFirestoreViews();
   </script>
 </body>
 </html>
